@@ -1,0 +1,37 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing:0;
+}
+
+header{
+    background-color: #66bb6a;
+    height: 20vh;
+    color: #ffffff;
+    padding-top: 30px;
+    padding-left: 50px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+
+}
+
+h2{
+    display: inline-block;
+    width: 50%;
+    padding-left: 160px;
+    margin-top: 40px;
+    
+}
+
+nav{
+    
+    display: inline;
+    width: 40%;
+    text-align: end;
+}
+
+a{
+    margin-left: 40px;
+    color: #ffffff;
+    text-decoration: none;
+}
